@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cherry Resto Cafe - VitFlow Tech Aperçu</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #0F172A 0%, #0A0F1A 100%);
+      color: #F8FAFC;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .flyer {
+      width: 100%;
+      max-width: 800px;
+      background: rgba(17, 24, 39, 0.95);
+      border: 1px solid #D4AF3744;
+      border-radius: 24px;
+      padding: 48px;
+      box-shadow: 0 0 60px #D4AF3733, 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .brand { text-align: center; margin-bottom: 32px; }
+    .brand-name { font-size: 1.25rem; font-weight: 800; color: #D4AF37; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand-location { font-size: 0.875rem; color: #94A3B8; margin-top: 4px; }
+    .biz-name { text-align: center; font-size: 2.5rem; font-weight: 900; line-height: 1.1; margin-bottom: 8px; background: linear-gradient(90deg, #F8FAFC, #D4AF37); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .biz-meta { text-align: center; font-size: 1.1rem; color: #D4AF37; margin-bottom: 24px; }
+    .tagline { text-align: center; font-size: 1.1rem; color: #CBD5E1; margin-bottom: 36px; font-style: italic; }
+    .services { background: rgba(0,0,0,0.3); border-radius: 16px; padding: 24px; margin-bottom: 28px; }
+    .services h3 { font-size: 1.25rem; font-weight: 700; color: #D4AF37; margin-bottom: 16px; text-align: center; }
+    .services ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+    .services li { padding: 10px 16px; background: rgba(212,175,55,0.1); border: 1px solid #D4AF3733; border-radius: 10px; font-size: 0.95rem; text-align: center; transition: all 0.2s; }
+    .services li:hover { background: rgba(212,175,55,0.2); border-color: #D4AF37; transform: translateY(-2px); }
+    .cta-box { background: linear-gradient(135deg, #D4AF3722, #0F172A); border: 2px solid #D4AF37; border-radius: 16px; padding: 28px; text-align: center; margin-bottom: 24px; }
+    .cta-box h3 { font-size: 1.25rem; font-weight: 800; color: #D4AF37; margin-bottom: 12px; }
+    .preview-url { font-family: 'JetBrains Mono', monospace; font-size: 1rem; color: #F8FAFC; word-break: break-all; margin-bottom: 8px; }
+    .preview-note { font-size: 0.9rem; color: #94A3B8; }
+    .wa-btn { display: inline-flex; align-items: center; gap: 10px; background: #D4AF37; color: #0F172A; padding: 16px 32px; border-radius: 50px; font-size: 1.1rem; font-weight: 800; text-decoration: none; box-shadow: 0 4px 20px #D4AF3766; transition: transform 0.2s, box-shadow 0.2s; }
+    .wa-btn:hover { transform: scale(1.03); box-shadow: 0 6px 30px #D4AF3799; }
+    .footer { text-align: center; margin-top: 32px; font-size: 0.75rem; color: #64748B; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <div class="flyer">
+    <div class="brand">
+      <div class="brand-name">VitFlow Tech</div>
+      <div class="brand-location">Conakry · Guinée</div>
+    </div>
+    <h1 class="biz-name">Cherry Resto Cafe</h1>
+    <div class="biz-meta">Restaurant - Fast food & Pâtisserie · Camayenne Corniche Nord, Conakry</div>
+    <p class="tagline">Saveurs gourmandes & ambiance chaleureuse à Conakry</p>
+
+    <div class="services">
+      <h3>Nos Services</h3>
+      <ul>
+<li>Plats Principaux</li><li>Pâtisserie</li><li>Boissons</li><li>Livraison</li>
+      </ul>
+    </div>
+
+    <div class="cta-box">
+      <h3>🎁 Aperçu Web &amp; Carte Digitale Prêts</h3>
+      <div class="preview-url">https://cherry-resto-cafe.vitflowtech.com</div>
+      <div class="preview-note">Scannez le QR ou cliquez — Démo live en 2 secondes</div>
+    </div>
+
+    <a href="https://wa.me/224666333363" class="wa-btn" target="_blank" rel="noopener">
+      💬 Discuter sur WhatsApp : +224666333363
+    </a>
+
+    <div class="footer">
+      Propulsé par VitFlow Tech · Déploiement Cloudflare · December 2026<br>
+      Slug: cherry-resto-cafe · Généré automatiquement par Terra
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "slug": "cherry-resto-cafe",
+  "business_name": "Cherry Resto Cafe",
+  "out_dir": "/home/kerfalla/vitflow-runtime/out/cherry-resto-cafe",
+  "first_message": "/home/kerfalla/vitflow-runtime/out/cherry-resto-cafe/first-message.txt",
+  "flyer_html": "/home/kerfalla/vitflow-runtime/out/cherry-resto-cafe/flyer-cherry-resto-cafe.html",
+  "flyer_svg": "/home/kerfalla/vitflow-runtime/out/cherry-resto-cafe/flyer-cherry-resto-cafe.svg",
+  "flyer_png": "/home/kerfalla/vitflow-runtime/out/cherry-resto-cafe/flyer-cherry-resto-cafe.png",
+  "generated_at": "2026-12-10T02:06:52.882154+00:00"
+}
